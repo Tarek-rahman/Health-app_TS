@@ -1,0 +1,45 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background-color: darkcyan;
+}
+.title{
+    text-align: center;
+    font-size: 40px;
+    color: white;
+    font-weight: 900;
+}
+.main{
+    display: flex;
+    justify-content: center;
+}
+.child_tracking{
+    width: 15%;
+    text-align: center;
+    padding: 10px 5px;
+    margin: 0 0 0 15px;
+    border-radius: 7px;
+    color: white;
+    background-color: aqua;
+}
+.child_tracking i{
+    font-size: 50px;
+    margin-top: 10px;
+}
+.child_tracking h5{
+    font-size: 20px;
+    text-transform: uppercase;
+}
+.child_tracking:nth-child(1){
+background-color: #c9cb23;
+}
+.child_tracking:nth-child(2){
+background-color: #000dff;
+}
+.child_tracking:nth-child(3){
+background-color: #00ff62;
+}
+.child_tracking:nth-child(4){
+background-color: #fb00ff;
+}

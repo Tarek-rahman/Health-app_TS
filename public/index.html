@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health App</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="tracking_area">
+        <div class="inner_tracking title">
+            <h2 id="heading">How are you feeling</h2>
+        </div>
+        <div class="inner_tracking main">
+            <div class="child_tracking">
+                <i class="fas fa-heartbeat"></i>
+                <h5>Heart Rate</h5>
+                <p><span class="counter" data-step="75">0</span> bmp</p>
+            </div>
+            <div class="child_tracking">
+                <i class="fas fa-moon"></i>
+                <h5>Sleep</h5>
+                <p><span class="counter" data-step="8">0</span> hrs</p>
+            </div>
+            <div class="child_tracking">
+                <i class="fas fa-cocktail"></i>
+                <h5>Water</h5>
+                <p><span class="counter" data-step="10">0</span> Glass</p>
+            </div>
+            <div class="child_tracking">
+                <i class="fa-solid fa-person-walking"></i>
+                <h5>Steps</h5>
+                <p><span class="counter" data-step="1100">0</span></p>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="../dist/script.js"></script>
+</body>
+
+</html>
